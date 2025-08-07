@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Green: #c5f82a;
+    --White: #ffffff;
+    --Grey700: #333333;
+    --Grey800: #1f1f1f;
+    --Grey900: #141414;
+}
+
+@media screen and (max-width:481px) {
+    body {
+    font-family: "inter", sans-serif;
+    background-color: var(--Grey900);
+    font-size: 14px;
+    padding: 5rem 1rem;
+}
+}
+
+@media screen and (min-width:481px) {
+    body {
+    font-family: "inter", sans-serif;
+    background-color: var(--Grey900);
+    font-size: 14px;
+}
+}
+
+.container {
+    background-color: var(--Grey800);
+    margin: 100px auto;
+    max-width: 400px;
+    padding: 2rem 0rem;
+    border-radius: 1rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.image {
+    width: 30%;
+    margin: 1.5rem;
+    border-radius: 20px;
+}
+
+.image img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+h2 {
+    color: var(--White);
+    margin-bottom: 1rem;
+    font-size: 1.6rem;
+}
+
+h4 {
+    color: var(--Green);
+    margin-bottom: 2.2rem;
+}
+
+p {
+    color:#898989;
+    font-size: 1rem;
+}
+
+ul {
+    list-style-type: none;
+    margin-top: 2rem;
+    text-align: center;
+    padding-inline: 1rem;
+}
+
+li {
+    margin: 1rem;
+}
+
+li a {
+    display: block;
+}
+
+li a,
+li a:visited {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    background-color: var(--Grey700);
+    color: var(--White);
+}
+
+li a:hover {
+    background-color: var(--Green);
+    color: var(--Grey900);
+}
+
+
+
+.attribution { font-size: 11px; text-align: center; }
+.attribution a { color: hsl(228, 45%, 44%); }
